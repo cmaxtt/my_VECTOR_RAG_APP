@@ -1,0 +1,10 @@
+# Vector RAG App Test Data
+
+The NerveCenter platform is a semantic query system built by CompuMax in 2026.
+It uses PostgreSQL with pgvector for storing high-dimensional embeddings.
+The embedding model used is Xenova/all-mpnet-base-v2, which produces 768-dimension vectors.
+DeepSeek API is utilized for generating human-like responses based on the retrieved context.
+The system is designed for high-performance, privacy-focused local GraphRAG operations.
+A key feature of the system is its ability to handle both structured SQL data and unstructured document uploads.
+The default port for the Vector RAG Web App is 3000.
+The database used is named 'graphrag' and it runs on port 5433 in a Docker container.
